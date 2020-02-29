@@ -9,5 +9,7 @@ WebPx Live Demo: [Demo.AdminLTE3.WebPx.com](https://demo.adminlte3.webpx.com)
 
 Please refer to the following pages:
 
+* [Features](../Features)
+* [Folder Structure](../Folder-Structure)
 * [Installation & Setup](../Installation-&-Setup)
 * [Partial Views](../Partial-Views)
