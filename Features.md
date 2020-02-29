@@ -1,0 +1,9 @@
+- Razor Class Library with embbeded resources
+- Split in Views so that it allows to replace one or more parts for the whole site, any area or folder
+- Configuration for adjusting which features you wan't to be called.
+- SideBar collapsible and persistent for the user
+- Layout includes various sections for extensibility
+    - Header, for links and metadata
+    - ThemeLinks, for replacing links to AdminLTE3 CSS files
+    - PageEnd, for extra html at the end of the page, before scripts
+    - Scripts, for additional javascript files/blocks
